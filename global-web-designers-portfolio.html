@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Web Designers Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+    color:#cbd5e1;
+}
+
+nav{
+    background:#1e293b;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 10%;
+}
+
+.about{
+    text-align:center;
+}
+
+.about h2,
+.portfolio h2,
+.services h2,
+.contact h2{
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.project img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:20px;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.service{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 25px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Global Web Designers</h1>
+    <p>Creative Web Designers Showcasing Innovative Websites Worldwide</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+        We are a global community of talented web designers creating modern,
+        responsive, and user-friendly websites for businesses, startups,
+        agencies, and entrepreneurs around the world.
+    </p>
+</section>
+
+<section id="portfolio" class="portfolio">
+    <h2>Featured Projects</h2>
+
+    <div class="portfolio-grid">
+
+        <div class="project">
+            <img src="https://via.placeholder.com/400x250" alt="Project 1">
+            <div class="project-content">
+                <h3>Corporate Website</h3>
+                <p>Professional business website with modern UI design.</p>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/400x250" alt="Project 2">
+            <div class="project-content">
+                <h3>E-Commerce Store</h3>
+                <p>Responsive online shopping platform with sleek design.</p>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/400x250" alt="Project 3">
+            <div class="project-content">
+                <h3>Startup Landing Page</h3>
+                <p>High-converting landing page focused on user engagement.</p>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://via.placeholder.com/400x250" alt="Project 4">
+            <div class="project-content">
+                <h3>Portfolio Website</h3>
+                <p>Elegant personal portfolio highlighting creative work.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="services" class="services">
+    <h2>Our Services</h2>
+
+    <div class="services-grid">
+
+        <div class="service">
+            <h3>Website Design</h3>
+            <p>Modern and visually appealing website interfaces.</p>
+        </div>
+
+        <div class="service">
+            <h3>Responsive Design</h3>
+            <p>Optimized layouts for desktop, tablet, and mobile devices.</p>
+        </div>
+
+        <div class="service">
+            <h3>UI/UX Design</h3>
+            <p>User-centered experiences that increase engagement.</p>
+        </div>
+
+        <div class="service">
+            <h3>Website Redesign</h3>
+            <p>Transform outdated websites into modern digital experiences.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Join Our Designer Network</h2>
+    <p>Connect with talented web designers from around the world.</p>
+    <a href="#">Get In Touch</a>
+</section>
+
+<footer>
+    <p>&copy; 2026 Global Web Designers Portfolio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
